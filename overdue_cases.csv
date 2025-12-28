@@ -1,0 +1,21 @@
+case_id,customer_name,amount_overdue,days_overdue,customer_type,past_recovery_success
+C001,ABC Retail,75000,90,Corporate,High
+C002,XYZ Traders,20000,30,SME,Medium
+C003,LMN Stores,120000,120,Corporate,Low
+C004,PQR Enterprises,45000,60,SME,Medium
+C005,Delta Supplies,90000,75,Corporate,High
+C006,Omega Mart,15000,20,Individual,High
+C007,Sunrise Distributors,30000,40,SME,Medium
+C008,BlueWave Pvt Ltd,110000,100,Corporate,Low
+C009,GreenLeaf Stores,25000,35,SME,Medium
+C010,Urban Retailers,80000,85,Corporate,High
+C011,QuickBuy,18000,25,Individual,High
+C012,Prime Wholesale,95000,95,Corporate,Low
+C013,ValueMart,22000,28,Individual,Medium
+C014,Skyline Traders,40000,55,SME,Medium
+C015,MegaCorp Ltd,200000,150,Corporate,Low
+C016,FreshChoice,16000,18,Individual,High
+C017,CityHub Stores,50000,65,SME,Medium
+C018,Nova Enterprises,105000,110,Corporate,Low
+C019,Everyday Needs,27000,32,Individual,Medium
+C020,Elite Supplies,85000,80,Corporate,High
